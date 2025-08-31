@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+            color: #333;
+            line-height: 1.6;
+        }
+        .cv-container {
+            max-width: 850px;
+            margin: 20px auto;
+            background-color: #fff;
+            padding: 0;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .header {
+            background-color: #004d99;
+            color: #fff;
+            padding: 20px 40px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+        .header p {
+            margin: 5px 0 0;
+            font-size: 14px;
+        }
+        .header .contact-info span {
+            margin-right: 20px;
+        }
+        .content {
+            padding: 20px 40px;
+        }
+        .section {
+            margin-bottom: 25px;
+        }
+        .section-header {
+            display: flex;
+            align-items: center;
+            font-size: 18px;
+            font-weight: bold;
+            color: #004d99;
+            border-bottom: 2px solid #004d99;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        .section-header .fa-circle {
+            font-size: 12px;
+            margin-right: 10px;
+            color: #004d99;
+        }
+        .job-entry {
+            margin-bottom: 20px;
+        }
+        .job-entry .date {
+            font-size: 12px;
+            color: #555;
+            margin-bottom: 5px;
+        }
+        .job-entry .title {
+            font-size: 16px;
+            font-weight: bold;
+        }
+        .job-entry .company {
+            font-style: italic;
+            margin-left: 5px;
+        }
+        .job-entry ul {
+            padding-left: 20px;
+            margin: 10px 0 0 0;
+        }
+        .job-entry li {
+            margin-bottom: 5px;
+        }
+        .project-entry {
+            margin-bottom: 20px;
+        }
+        .project-entry .title {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .project-entry p {
+            margin: 0;
+        }
+        .skills-list {
+            margin: 0;
+            padding-left: 20px;
+        }
+        .skills-list li {
+            margin-bottom: 5px;
+        }
+        .education-entry {
+            margin-bottom: 20px;
+        }
+        .education-entry .date {
+            font-size: 12px;
+            color: #555;
+            margin-bottom: 5px;
+        }
+        .education-entry .degree {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .education-entry .field-of-study {
+            margin-top: 5px;
+        }
+        @page {
+            size: A4;
+            margin: 20mm 15mm;
+        }
+        @media print {
+            body {
+                background-color: #fff;
+            }
+            .cv-container {
+                box-shadow: none;
+                margin: 0;
+                width: 100%;
+                max-width: none;
+            }
+            .section {
+                page-break-inside: avoid;
+            }
+            .job-entry {
+                page-break-inside: avoid;
+            }
+            .job-entry:last-of-type {
+                page-break-after: always;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="cv-container">
+    <div class="header">
+        <h1>Muhammad Mudassar Bashir</h1>
+        <p>
+            <span class="contact-info">Phone: (+92) 3069344142 (Mobile)</span> | 
+            <span class="contact-info">Email: mudassarbashir654@gmail.com</span> | 
+            <span class="contact-info">Address: Islamabad, Pakistan (Home)</span>
+        </p>
+    </div>
+
+    <div class="content">
+
+        <div class="section">
+            <h2 class="section-header"><i class="fas fa-circle"></i>WORK EXPERIENCE</h2>
+            <div class="job-entry">
+                <div class="date">26/12/2021 – Present Islamabad, Pakistan</div>
+                <div class="title">NETWORK DESIGN ENGINEER (RAN)<span class="company">HUAWEI</span></div>
+                <ul>
+                    <li><b>Wireless Network Design & Optimization</b>
+                        <ul>
+                            <li>Designed and optimized LTE and 5G wireless networks, focusing on capacity planning and performance tuning.</li>
+                            <li>Authored HLDs, LLDs, and BOQs to align solutions with client requirements.</li>
+                        </ul>
+                    </li>
+                    <li><b>Performance & Signal Processing</b>
+                        <ul>
+                            <li>Conducted live network analysis and implemented advanced optimization techniques to improve data throughput and call drop rates.</li>
+                        </ul>
+                    </li>
+                    <li><b>Advanced Technology Integration</b>
+                        <ul>
+                            <li>Engaged in MIMO, OFDM, and antenna trials for next-generation wireless technologies.</li>
+                            <li>Integrated AI-driven automation into network monitoring for proactive issue detection.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <div class="job-entry">
+                <div class="date">07/2021 – 07/2021 United Kingdom (Virtual)</div>
+                <div class="title">ENGINEERING & INFRASTRUCTURE INTERN<span class="company">Bright Network UK</span></div>
+                <ul>
+                    <li>Collaborated on virtual engineering projects and contributed to technical reports.</li>
+                </ul>
+            </div>
+            <div class="job-entry">
+                <div class="date">07/2021 – 09/2021 Taxila, Pakistan</div>
+                <div class="title">ELECTRICAL ENGINEERING INTERN<span class="company">Heavy Industries Taxila</span></div>
+                <ul>
+                    <li>Gained hands-on experience with industrial control circuits, PLC systems, and transformers.</li>
+                </ul>
+            </div>
+            <div class="job-entry">
+                <div class="date">07/2021 – 09/2021 Lahore, Pakistan</div>
+                <div class="title">ELECTRICAL ENGINEERING INTERN<span class="company">Transfopower Industries</span></div>
+                <ul>
+                    <li>Assisted in the manufacturing, diagnosis, and troubleshooting of HV, LV, and MV transformers.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-header"><i class="fas fa-circle"></i>EDUCATION AND TRAINING</h2>
+            <div class="education-entry">
+                <div class="date">09/2017 – 07/2021 Taxila, Pakistan</div>
+                <div class="degree">BS Electrical Engineering</div>
+                <div class="field-of-study">Major: Electronics & Telecom</div>
+            </div>
+            <div class="education-entry">
+                <div class="date">03/2015 – 07/2017 Wah Cantt, Pakistan</div>
+                <div class="degree">12th Certificate</div>
+                <div class="field-of-study">Field of Study: Pre-Engineering</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-header"><i class="fas fa-circle"></i>PROJECTS</h2>
+            <div class="project-entry">
+                <div class="title">Dielectric Resonator Antenna for 5G Applications (3.5 GHz Band)</div>
+                <p>Designed and analyzed a compact antenna for high-gain and wideband 5G applications. Utilized MIMO techniques to improve signal efficiency, strengthening skills in antenna design, RF systems, and advanced simulation tools.</p>
+            </div>
+            <div class="project-entry">
+                <div class="title">Design and Development of an Arduino-Based Quadcopter</div>
+                <p>Engineered and built a working quadcopter prototype, developing custom control algorithms for stable flight and integrating electronic components and embedded systems.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-header"><i class="fas fa-circle"></i>RESEARCH INTERESTS</h2>
+            <ul class="skills-list">
+                <li>Wireless Communications & Smart Antennas (MIMO, OFDM, WSN)</li>
+                <li>AI and Machine Learning in Communication Systems</li>
+                <li>Signal Processing and Optimization for Next-Generation Networks</li>
+                <li>Antenna Design, Electromagnetic Compatibility, RF Systems</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2 class="section-header"><i class="fas fa-circle"></i>TECHNICAL SKILLS</h2>
+            <ul class="skills-list">
+                <li><b>Programming:</b> Proficient in MATLAB, Python, and C++.</li>
+                <li><b>Simulation Tools:</b> Experienced with HFSS, CST, and ADS for RF and antenna design.</li>
+                <li><b>Telecom:</b> Strong knowledge of LTE, 5G NR, and hands-on experience with RAN planning and optimization.</li>
+                <li><b>Networking:</b> Certified in HCIA Routing & Switching, with skills in data analysis.</li>
+                <li><b>Languages:</b> English (C1), Urdu (Native)</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2 class="section-header"><i class="fas fa-circle"></i>CERTIFICATIONS</h2>
+            <ul class="skills-list">
+                <li>Huawei Certified ICT Associate (HCIA) – Routing & Switching</li>
+                <li>Data Analyst Certification</li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
